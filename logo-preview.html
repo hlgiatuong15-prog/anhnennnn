@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gia Tường – Logo &amp; App Icon Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0A0E17; --surface: #121826; --surface-2: #182033;
+    --border: #243049; --text: #E8ECF5; --muted: #A0ABC2;
+    --accent: #4F46E5; --accent-soft: rgba(154,161,255,.14);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 20px 60px;
+    font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.5;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 24px; }
+  .sub { color: var(--muted); margin: 0 0 28px; font-size: 14.5px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 20px;
+  }
+  .card h2 { margin: 0 0 14px; font-size: 15px; color: var(--muted); font-weight: 600; }
+  .phone-mock {
+    background: linear-gradient(145deg, #3b2633 0%, #2b1d2e 50%, #1c192b 100%);
+    border-radius: 20px; padding: 32px 20px; display: grid; place-items: center;
+  }
+  .app-tile { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .app-tile svg { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 10px 26px rgba(0,0,0,.45); }
+  .app-tile span { color: #fff; font-size: 12.5px; font-weight: 500; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+  .brand-row { display: flex; flex-direction: column; gap: 14px; }
+  .brand-preview {
+    display: flex; align-items: center; gap: 12px; padding: 14px 16px;
+    border-radius: 12px; font-weight: 700; font-size: 17px; line-height: 1.2;
+  }
+  .brand-preview.dark { background: #121826; border: 1px solid #243049; color: #E8ECF5; }
+  .brand-preview.light { background: #FFFFFF; border: 1px solid #E1E6EF; color: #0F172A; }
+  .brand-preview small { display: block; font-weight: 400; font-size: 12px; opacity: .7; }
+  .brand-preview svg { width: 40px; height: 40px; border-radius: 12px; flex: none; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 16px; border-radius: 10px; border: 1px solid #364A72;
+    background: var(--surface-2); color: var(--text); font: inherit;
+    font-size: 14px; font-weight: 600; cursor: pointer;
+  }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn:hover { filter: brightness(1.1); }
+  pre {
+    margin: 0; padding: 14px; border-radius: 12px; background: #0B101B;
+    border: 1px solid var(--border); overflow-x: auto; font-size: 12.5px; color: #CBD5E1;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Gia Tường – Logo &amp; App Icon</h1>
+  <p class="sub">Thiết kế theo hệ thống màu Indigo (#4F46E5) · Vector SVG sắc nét mọi kích thước · Xuất PNG cài màn hình chính điện thoại</p>
+
+  <div class="grid">
+    <div class="card">
+      <h2>1. Xem trước trên màn hình điện thoại</h2>
+      <div class="phone-mock">
+        <div class="app-tile">
+          <svg id="mainLogoSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+            <defs>
+              <linearGradient id="gt-bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#6366F1"/>
+                <stop offset="55%" stop-color="#4F46E5"/>
+                <stop offset="100%" stop-color="#312E81"/>
+              </linearGradient>
+              <linearGradient id="gt-glass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="100%" stop-color="#C7D2FE"/>
+              </linearGradient>
+            </defs>
+            <!-- Nền Squircle -->
+            <rect width="512" height="512" rx="112" fill="url(#gt-bg)"/>
+            <!-- Viền sáng nhẹ tạo chiều sâu -->
+            <rect x="6" y="6" width="500" height="500" rx="106" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="4"/>
+
+            <!-- Chữ G cách điệu bao quanh dáng xe -->
+            <path d="M 358 164
+                     A 132 132 0 1 0 388 268
+                     L 276 268"
+                  fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Chấm trạng thái "Xe sẵn sàng" (Emerald #4ADE80) ở đầu thanh ngang chữ G -->
+            <circle cx="388" cy="164" r="22" fill="#4ADE80"/>
+
+            <!-- Dáng đầu xe tối giản nằm gọn trong lòng chữ G -->
+            <g transform="translate(154, 198)">
+              <!-- Mui & kính xe -->
+              <path d="M 36 52 L 54 16 C 60 6 70 2 84 2 L 136 2 C 150 2 160 6 166 16 L 184 52 Z" fill="url(#gt-glass)" opacity="0.92"/>
+              <!-- Thân xe -->
+              <rect x="16" y="48" width="188" height="62" rx="20" fill="#FFFFFF"/>
+              <!-- Lưới tản nhiệt / cản trước Indigo -->
+              <rect x="74" y="72" width="72" height="16" rx="8" fill="#4338CA"/>
+              <!-- Đèn pha 2 bên -->
+              <circle cx="46" cy="76" r="10" fill="#6366F1"/>
+              <circle cx="174" cy="76" r="10" fill="#6366F1"/>
+              <!-- 2 bánh xe -->
+              <rect x="30" y="106" width="32" height="22" rx="8" fill="#C7D2FE"/>
+              <rect x="158" y="106" width="32" height="22" rx="8" fill="#C7D2FE"/>
+            </g>
+          </svg>
+          <span>Quản lý thuê xe</span>
+        </div>
+      </div>
+      <div class="btns">
+        <button class="btn primary" onclick="downloadPng(180, 'gia-tuong-icon-180.png')">Tải PNG 180×180 (iOS)</button>
+        <button class="btn" onclick="downloadPng(512, 'gia-tuong-icon-512.png')">Tải PNG 512×512 (Android)</button>
+        <button class="btn" onclick="downloadSvg()">Tải SVG gốc</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>2. Xem trước trong thanh Sidebar (40×40px)</h2>
+      <div class="brand-row">
+        <div class="brand-preview dark">
+          <svg viewBox="0 0 512 512" aria-hidden="true">
+            <use href="#gt-logo-sym"/>
+          </svg>
+          <div>Gia Tường<small>Quản lý thuê xe · Dark mode</small></div>
+        </div>
+        <div class="brand-preview light">
+          <svg viewBox="0 0 512 512" aria-hidden="true">
+            <use href="#gt-logo-sym"/>
+          </svg>
+          <div>Gia Tường<small>Quản lý thuê xe · Light mode</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3. Mã SVG Symbol thu gọn để dán trực tiếp vào Index.html</h2>
+    <pre id="codeOut"></pre>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gt-logo-sym" viewBox="0 0 512 512">
+    <defs>
+      <linearGradient id="gt-bg-2" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#6366F1"/>
+        <stop offset="55%" stop-color="#4F46E5"/>
+        <stop offset="100%" stop-color="#312E81"/>
+      </linearGradient>
+    </defs>
+    <rect width="512" height="512" rx="112" fill="url(#gt-bg-2)"/>
+    <path d="M 358 164 A 132 132 0 1 0 388 268 L 276 268" fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="388" cy="164" r="22" fill="#4ADE80"/>
+    <g transform="translate(154, 198)">
+      <path d="M 36 52 L 54 16 C 60 6 70 2 84 2 L 136 2 C 150 2 160 6 166 16 L 184 52 Z" fill="#E0E7FF"/>
+      <rect x="16" y="48" width="188" height="62" rx="20" fill="#FFFFFF"/>
+      <rect x="74" y="72" width="72" height="16" rx="8" fill="#4338CA"/>
+      <circle cx="46" cy="76" r="10" fill="#6366F1"/>
+      <circle cx="174" cy="76" r="10" fill="#6366F1"/>
+      <rect x="30" y="106" width="32" height="22" rx="8" fill="#C7D2FE"/>
+      <rect x="158" y="106" width="32" height="22" rx="8" fill="#C7D2FE"/>
+    </g>
+  </symbol>
+</svg>
+
+<script>
+const svgEl = document.getElementById('mainLogoSvg');
+document.getElementById('codeOut').textContent = new XMLSerializer().serializeToString(svgEl);
+
+function downloadSvg() {
+  const s = new XMLSerializer().serializeToString(svgEl);
+  const blob = new Blob([s], { type: 'image/svg+xml;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'gia-tuong-logo.svg';
+  a.click();
+}
+
+function downloadPng(size, filename) {
+  const s = new XMLSerializer().serializeToString(svgEl);
+  const img = new Image();
+  const svgBlob = new Blob([s], { type: 'image/svg+xml;charset=utf-8' });
+  const url = URL.createObjectURL(svgBlob);
+  img.onload = () => {
+    const canvas = document.createElement('canvas');
+    canvas.width = size;
+    canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(img, 0, 0, size, size);
+    URL.revokeObjectURL(url);
+    canvas.toBlob(blob => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      a.click();
+    }, 'image/png');
+  };
+  img.src = url;
+}
+</script>
+</body>
+</html>

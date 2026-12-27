@@ -7,12 +7,40 @@
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/hlgiatuong15-prog/anhnennnn/main/gia-tuong-icon-180.png">
   <link rel="apple-touch-icon" sizes="180x180" href="https://raw.githubusercontent.com/hlgiatuong15-prog/anhnennnn/main/gia-tuong-icon-180.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Quản lý thuê xe">
   <style>
-    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0A0E17; }
-    iframe { width: 100%; height: 100%; border: 0; display: block; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0A0E17; color: #E8ECF5; text-align: center;
+    }
+    .card {
+      max-width: 360px; width: 100%; padding: 28px 22px; border-radius: 20px;
+      background: #121826; border: 1px solid #243049;
+    }
+    .icon { width: 84px; height: 84px; border-radius: 20px; margin-bottom: 14px; }
+    h1 { margin: 0 0 6px; font-size: 19px; }
+    p { margin: 0 0 20px; font-size: 14px; color: #A0ABC2; line-height: 1.5; }
+    .btn {
+      display: block; width: 100%; padding: 13px 18px; border-radius: 12px;
+      background: #4F46E5; color: #fff; font-weight: 600; font-size: 15px;
+      text-decoration: none;
+    }
   </style>
+  <script>
+    var APP_URL = 'https://script.google.com/macros/s/AKfycbyJ_NyYywUy-Nibhyp4f71_BA1q0BpfeHBpYz_g2rdP1a7D8_8zkhIL2OybnMvq5yADBg/exec';
+    if (window.navigator.standalone || window.matchMedia('(display-mode: standalone)').matches) {
+      window.location.replace(APP_URL);
+    }
+  </script>
 </head>
 <body>
-  <iframe src="https://script.google.com/macros/s/AKfycbyJ_NyYywUy-Nibhyp4f71_BA1q0BpfeHBpYz_g2rdP1a7D8_8zkhIL2OybnMvq5yADBg/exec" allow="camera; microphone; clipboard-write"></iframe>
+  <div class="card">
+    <img class="icon" src="https://raw.githubusercontent.com/hlgiatuong15-prog/anhnennnn/main/gia-tuong-icon-180.png" alt="Gia Tường">
+    <h1>Gia Tường – Quản lý thuê xe</h1>
+    <p>Trên Safari iPhone, bấm <b>Chia sẻ → Thêm vào Màn hình chính</b> để lưu ứng dụng với logo mới.<br><br>Sau đó mở từ màn hình chính để vào thẳng phần mềm.</p>
+    <a class="btn" href="https://script.google.com/macros/s/AKfycbyJ_NyYywUy-Nibhyp4f71_BA1q0BpfeHBpYz_g2rdP1a7D8_8zkhIL2OybnMvq5yADBg/exec">Mở ứng dụng ngay</a>
+  </div>
 </body>
 </html>
